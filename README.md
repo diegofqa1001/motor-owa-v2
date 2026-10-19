@@ -58,7 +58,7 @@ src/motor_owa/
   engine.py          ciclo completo + backtest de panel 70-20-10
   validation.py      RMSE, MAE, MAPE, NDCG@k, MRR, consistencia ordinal
   data.py            yfinance CO/US, CSV, panel sintético (solo tests)
-  viz.py             figuras Okabe-Ito, fondo blanco, 300 dpi
+  viz.py             figuras en azul marino y grises, fondo blanco, 300 dpi
 scripts/run_demo.py  demo de un comando
 scripts/verify_vol_range_real_data.py  Hallazgo 3: cota de seguridad de
                       common_vol_range() sobre datos reales

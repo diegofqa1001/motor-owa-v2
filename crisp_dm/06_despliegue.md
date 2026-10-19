@@ -3,7 +3,7 @@
 - **Paquete instalable** `motor-owa-v2` (pip install -e .), API pública en
   `motor_owa/__init__.py`.
 - **Demo de un comando:** `python scripts/run_demo.py [--market co|us]`
-  → figuras Okabe-Ito 300 dpi (fondo blanco) + CSV de resultados.
+  → figuras en azul marino y grises 300 dpi (fondo blanco) + CSV de resultados.
 - **Reproducibilidad:** semilla global (`EngineConfig.seed`), tests
   `pytest` (41 casos), sin dependencias más allá de numpy/pandas/matplotlib
   (yfinance opcional).

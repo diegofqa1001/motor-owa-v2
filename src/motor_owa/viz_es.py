@@ -1,7 +1,7 @@
 """Rotulado en espanol para las figuras de la monografia.
 
 Coma decimal en los ejes (formateador), nombres de perfiles en espanol,
-paleta Okabe-Ito, fondo blanco y 300 dpi.
+paleta institucional (azul marino y grises), fondo blanco y 300 dpi.
 """
 from __future__ import annotations
 

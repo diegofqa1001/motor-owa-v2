@@ -1,4 +1,4 @@
-"""Visualizaciones Okabe-Ito, fondo blanco, 300 dpi (estandar de la tesis)."""
+"""Visualizaciones azul marino y grises, fondo blanco, 300 dpi (estandar de la tesis)."""
 from __future__ import annotations
 
 from typing import Dict, List, Optional
@@ -8,9 +8,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-#: Paleta Okabe-Ito (accesible para daltonismo), 8 colores = 8 perfiles.
-OKABE_ITO: List[str] = ["#000000", "#E69F00", "#56B4E9", "#009E73",
-                        "#F0E442", "#0072B2", "#D55E00", "#CC79A7"]
+#: Paleta azul marino y grises , 8 colores = 8 perfiles.
+OKABE_ITO: List[str] = ["#000000", "#8C8C8C", "#9AACC2", "#4F6D8F",
+                        "#B8AE9C", "#1F3A5F", "#3F3F3F", "#8A7D72"]
 
 __all__ = ["OKABE_ITO", "style", "plot_orness_ladder", "plot_frontier",
            "plot_adaptive_path"]
