@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Si usa este software o estos datos, cítelos con los metadatos de este archivo."
+title: "motor-owa-v2: motor adaptativo de recomendación de portafolios"
+authors:
+  - family-names: "Quintero-Avellaneda"
+    given-names: "Diego Fernando"
+    orcid: "https://orcid.org/0009-0008-2422-5374"
+    affiliation: "Universidad Nacional de Colombia, Sede Manizales"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: MIT
+repository-code: "https://github.com/diegofqa1001/motor-owa-v2"
